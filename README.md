@@ -7,3 +7,5 @@
 Entry for make.fun: https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5
 
 Run with Node.js 22: `node main.ts`
+
+https://make.fun/bounty/u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5
